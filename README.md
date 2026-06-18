@@ -48,14 +48,92 @@ php -S localhost:8000
 
 ## Git Commands Used
 
+### Initialize a new Git repository
+
+This command creates a new Git repository in the project folder and starts version control tracking.
+
 ```bash
 git init
+```
+
+### Rename the default branch to main
+
+This command renames the current branch to `main`, which is commonly used as the primary branch.
+
+```bash
+git branch -M main
+```
+
+### Add files to the staging area
+
+This command prepares project files to be included in the next commit.
+
+```bash
 git add .
-git commit -m "message"
-git branch development
+```
+
+### Create a commit
+
+This command saves a snapshot of the staged changes with a descriptive message.
+
+```bash
+git commit -m "Added project README documentation"
+git commit -m "Added core student management functionality"
+git commit -m "Added application styling"
+git commit -m "Implemented client-side functionality"
+git commit -m "Added database scripts and project assets"
+git commit -m "Added future enhancements section"
+```
+
+### Create a new development branch
+
+This command creates a separate branch for developing new features without affecting the main branch.
+
+```bash
+git checkout -b development
+```
+
+### Switch between branches
+
+This command changes the current working branch.
+
+```bash
+git checkout main
 git checkout development
+```
+
+### Merge changes into the main branch
+
+This command combines changes from the development branch into the main branch.
+
+```bash
 git merge development
-git push origin main
+```
+
+### Connect the local repository to GitHub
+
+This command links the local repository to the remote GitHub repository.
+
+```bash
+git remote add origin <repository-url>
+```
+
+### Push changes to GitHub
+
+This command uploads commits from the local repository to GitHub.
+
+```bash
+git push -u origin main
+git push -u origin development
+```
+
+### View commit history
+
+This command displays the project's commit history.
+
+```bash
+git log --oneline
+git log --oneline --graph --all
 ```
 
 ## GitHub Repository Link
