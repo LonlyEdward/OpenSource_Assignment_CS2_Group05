@@ -61,3 +61,9 @@ git push origin main
 ## GitHub Repository Link
 
 https://github.com/LonlyEdward/OpenSource_Assignment_CS2_Group05
+
+## Future Improvements
+
+- Export student records to PDF.
+- Add attendance management.
+- Add role-based access control.
